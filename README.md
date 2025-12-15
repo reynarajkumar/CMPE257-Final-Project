@@ -1,6 +1,6 @@
-# 🌍 Air Quality Index (AQI) Prediction System
+# Air Quality Index Prediction System
 
-A comprehensive Machine Learning project for predicting Air Quality Index using ensemble learning methods, featuring an interactive Streamlit dashboard for visualization and real-time predictions.
+A comprehensive Machine Learning project for predicting Air Quality Index (AQI) using ensemble learning methods, featuring an interactive Streamlit dashboard for visualization and real-time predictions.
 
 ## 📋 Project Overview
 
@@ -178,11 +178,3 @@ ML/
 ## 📄 License
 
 This project is for educational purposes.
-
-## 👨‍💻 Author
-
-Masters Student - Machine Learning Program (2024-2025)
-
----
-
-**Built with ❤️ using Python, Streamlit, and Scikit-learn**
